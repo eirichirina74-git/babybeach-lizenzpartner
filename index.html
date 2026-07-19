@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BabyBeach Lizenzpartner werden – 100% Umsatz, 0% Royalties | Salzspielplatz</title>
+<meta name="description" content="Werden Sie BabyBeach-Lizenzpartner: bewährtes Konzept seit 2010, 63+ Standorte, KfW-fähige Finanzierung, 100% Umsatz bleibt bei Ihnen. Jetzt Präsentation anfordern.">
+<style>
+  :root{
+    --pink:#E63B7A;
+    --blue:#3FA9F5;
+    --dark:#1A2A3A;
+    --soft:#F7FAFC;
+    --yellow:#FFC93C;
+    --green:#2EC27E;
+    --grey:#5A6A78;
+    --border:#E1E8ED;
+    --shadow:0 8px 30px rgba(20,40,60,.08);
+    --shadow-strong:0 12px 40px rgba(230,59,122,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    color:var(--dark);
+    line-height:1.6;
+    background:#fff;
+    -webkit-font-smoothing:antialiased;
+  }
+  .container{max-width:1180px;margin:0 auto;padding:0 24px}
+  h1,h2,h3,h4{line-height:1.2;font-weight:800;color:var(--dark)}
+  h1{font-size:clamp(2rem,4.5vw,3.5rem)}
+  h2{font-size:clamp(1.6rem,3.2vw,2.5rem);margin-bottom:16px}
+  h3{font-size:1.3rem;margin-bottom:10px}
+  p{color:var(--grey);font-size:1.05rem}
+  .accent{color:var(--pink)}
+  .accent-blue{color:var(--blue)}
+  section{padding:80px 0}
+  section.tight{padding:50px 0}
+
+  /* Top bar */
+  .topbar{
+    background:var(--dark);color:#fff;font-size:.9rem;padding:8px 0;
+  }
+  .topbar .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+  .topbar a{color:#fff;text-decoration:none;opacity:.9}
+  .topbar a:hover{opacity:1}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;background:#fff;
+    box-shadow:0 2px 12px rgba(0,0,0,.04);
+  }
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+  .logo{font-weight:900;font-size:1.6rem;letter-spacing:-.5px;display:flex;align-items:center;gap:0;text-decoration:none}
+  .logo .sun{font-size:1.8rem;margin-right:8px}
+  .logo .baby{color:var(--pink)}
+  .logo .beach{color:var(--blue)}
+  .nav-links{display:flex;gap:28px;align-items:center}
+  .nav-links a{color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem}
+  .nav-links a:hover{color:var(--pink)}
+  .btn{
+    display:inline-block;padding:14px 28px;border-radius:50px;
+    font-weight:700;text-decoration:none;font-size:1rem;
+    transition:transform .2s, box-shadow .2s;
+    border:none;cursor:pointer;
+  }
+  .btn-primary{background:var(--pink);color:#fff;box-shadow:var(--shadow-strong)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 44px rgba(230,59,122,.28)}
+  .btn-outline{background:#fff;color:var(--pink);border:2px solid var(--pink)}
+  .btn-outline:hover{background:var(--pink);color:#fff}
+  .btn-large{padding:18px 40px;font-size:1.1rem}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#FFF5F8 0%,#E8F4FE 100%);
+    padding:70px 0 90px;position:relative;overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;background:#fff;
+    padding:8px 16px;border-radius:50px;font-size:.9rem;font-weight:600;
+    color:var(--pink);box-shadow:var(--shadow);margin-bottom:24px;
+  }
+  .hero h1{margin-bottom:24px}
+  .hero h1 span{background:linear-gradient(135deg,var(--pink),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .hero-sub{font-size:1.2rem;color:var(--grey);margin-bottom:32px;max-width:540px}
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+  .hero-stats{display:flex;gap:32px;flex-wrap:wrap}
+  .hero-stat{display:flex;align-items:center;gap:10px}
+  .hero-stat .num{font-weight:800;font-size:1.5rem;color:var(--dark)}
+  .hero-stat .lbl{font-size:.85rem;color:var(--grey)}
+  .hero-image{
+    border-radius:24px;aspect-ratio:1/1;
+    box-shadow:var(--shadow);overflow:hidden;
+    background:linear-gradient(135deg,#FFD6E5,#B8DDFE);
+  }
+  .hero-image img{
+    width:100%;height:100%;object-fit:cover;display:block;
+  }
+
+  /* Trust bar */
+  .trust-bar{
+    background:#fff;padding:32px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+  }
+  .trust-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;text-align:center}
+  .trust-item .n{font-size:1.8rem;font-weight:900;color:var(--pink);display:block}
+  .trust-item .l{font-size:.85rem;color:var(--grey);font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+
+  /* Vorteile */
+  .section-head{text-align:center;max-width:720px;margin:0 auto 56px}
+  .section-head .eyebrow{
+    display:inline-block;color:var(--pink);font-weight:700;text-transform:uppercase;
+    font-size:.85rem;letter-spacing:1.5px;margin-bottom:12px;
+  }
+  .vorteile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .vorteil{
+    background:#fff;border:1px solid var(--border);border-radius:20px;padding:32px;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .vorteil:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .vorteil .icon{
+    width:56px;height:56px;border-radius:16px;
+    background:linear-gradient(135deg,var(--pink),var(--blue));
+    display:flex;align-items:center;justify-content:center;font-size:1.7rem;margin-bottom:20px;
+  }
+  .vorteil h3{font-size:1.2rem}
+
+  /* Konzept (warum BB) */
+  .konzept{background:var(--soft)}
+  .konzept-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .konzept ul{list-style:none;margin-top:24px}
+  .konzept li{padding:14px 0 14px 36px;position:relative;font-size:1.05rem;color:var(--dark);border-bottom:1px solid var(--border)}
+  .konzept li:last-child{border:none}
+  .konzept li::before{
+    content:"✓";position:absolute;left:0;top:14px;
+    width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;
+  }
+  .konzept li.no::before{content:"✗";background:#FFE0E0;color:#D63333}
+  .konzept-img{
+    border-radius:24px;aspect-ratio:4/5;
+    box-shadow:var(--shadow);overflow:hidden;
+    background:linear-gradient(135deg,#FFE0EC,#D6ECFE);
+  }
+  .konzept-img img{
+    width:100%;height:100%;object-fit:cover;display:block;
+  }
+
+  /* Formate (3 cards) */
+  .formate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+  .format-card{
+    background:#fff;border:2px solid var(--border);border-radius:24px;padding:36px 28px;
+    display:flex;flex-direction:column;position:relative;transition:all .2s;
+  }
+  .format-card.featured{border-color:var(--pink);box-shadow:var(--shadow-strong);transform:scale(1.03)}
+  .format-card.featured::before{
+    content:"BELIEBTESTE WAHL";position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+    background:var(--pink);color:#fff;padding:6px 18px;border-radius:50px;
+    font-size:.75rem;font-weight:800;letter-spacing:1px;
+  }
+  .format-card h3{font-size:1.4rem;margin-bottom:6px}
+  .format-card .sub{color:var(--grey);font-size:.9rem;margin-bottom:24px}
+  .format-card .size{font-size:2rem;font-weight:900;color:var(--pink);margin-bottom:24px}
+  .format-card ul{list-style:none;margin-bottom:28px;flex-grow:1}
+  .format-card li{padding:8px 0 8px 28px;position:relative;color:var(--dark)}
+  .format-card li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+  .format-card .btn{margin-top:auto}
+
+  /* Investition */
+  .invest{background:linear-gradient(135deg,#1A2A3A 0%,#2A3F5C 100%);color:#fff;text-align:center;border-radius:32px;padding:60px 40px;margin:40px auto;max-width:1100px}
+  .invest h2{color:#fff}
+  .invest p{color:rgba(255,255,255,.85);font-size:1.1rem;margin-bottom:32px}
+  .invest-range{
+    display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+    padding:24px 48px;border-radius:20px;margin:24px 0;
+  }
+  .invest-range .num{font-size:3rem;font-weight:900;color:var(--yellow)}
+  .invest-range .lbl{display:block;font-size:.9rem;text-transform:uppercase;letter-spacing:1.5px;color:rgba(255,255,255,.7)}
+  .invest-meta{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin-top:28px}
+  .invest-meta div{font-size:.95rem;color:rgba(255,255,255,.85)}
+  .invest-meta strong{color:var(--yellow)}
+
+  /* Schritte */
+  .schritte-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;position:relative}
+  .schritt{
+    background:#fff;border:1px solid var(--border);border-radius:20px;padding:36px 28px;position:relative;
+  }
+  .schritt-num{
+    width:48px;height:48px;border-radius:50%;background:var(--pink);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.2rem;
+    margin-bottom:20px;box-shadow:var(--shadow-strong);
+  }
+
+  /* Testimonials */
+  .testimonials{background:var(--soft)}
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .testi{
+    background:#fff;border-radius:20px;padding:32px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;
+  }
+  .testi .stars{color:var(--yellow);font-size:1.1rem;margin-bottom:16px}
+  .testi blockquote{font-style:italic;color:var(--dark);font-size:1.05rem;margin-bottom:20px;flex-grow:1;line-height:1.6}
+  .testi-author{display:flex;align-items:center;gap:12px;border-top:1px solid var(--border);padding-top:16px}
+  .testi-avatar{
+    width:48px;height:48px;border-radius:50%;
+    background:linear-gradient(135deg,var(--pink),var(--blue));
+    display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;
+  }
+  .testi-name{font-weight:700;color:var(--dark)}
+  .testi-loc{font-size:.85rem;color:var(--grey)}
+
+  /* FAQ */
+  .faq-list{max-width:840px;margin:0 auto}
+  .faq-item{
+    background:#fff;border:1px solid var(--border);border-radius:14px;margin-bottom:12px;overflow:hidden;
+  }
+  .faq-q{
+    padding:20px 24px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;align-items:center;
+    color:var(--dark);
+  }
+  .faq-q:hover{color:var(--pink)}
+  .faq-q::after{content:"+";font-size:1.4rem;color:var(--pink);transition:transform .2s}
+  .faq-item.open .faq-q::after{transform:rotate(45deg)}
+  .faq-a{padding:0 24px;max-height:0;overflow:hidden;transition:max-height .3s, padding .3s;color:var(--grey)}
+  .faq-item.open .faq-a{padding:0 24px 22px;max-height:400px}
+
+  /* Form */
+  .form-section{
+    background:linear-gradient(135deg,#FFF0F6 0%,#E5F1FE 100%);
+    padding:80px 0;
+  }
+  .form-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center;max-width:1000px;margin:0 auto}
+  .form-card{
+    background:#fff;border-radius:24px;padding:40px;box-shadow:var(--shadow);
+  }
+  .form-card h3{font-size:1.5rem;margin-bottom:8px}
+  .form-card p{margin-bottom:24px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-weight:600;font-size:.9rem;color:var(--dark);margin-bottom:6px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:12px 16px;border:1.5px solid var(--border);border-radius:10px;
+    font-family:inherit;font-size:1rem;transition:border-color .2s;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--pink)}
+  .form-info ul{list-style:none}
+  .form-info li{padding:10px 0 10px 32px;position:relative;color:var(--dark);font-size:1.05rem}
+  .form-info li::before{
+    content:"✓";position:absolute;left:0;top:10px;
+    width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;
+  }
+  .small{font-size:.8rem;color:var(--grey)}
+
+  /* Footer */
+  footer{background:var(--dark);color:#fff;padding:60px 0 30px}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  footer h4{color:#fff;margin-bottom:16px;font-size:1rem;text-transform:uppercase;letter-spacing:1px}
+  footer a{color:rgba(255,255,255,.7);text-decoration:none;display:block;padding:4px 0}
+  footer a:hover{color:#fff}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;text-align:center;color:rgba(255,255,255,.5);font-size:.85rem}
+
+  /* Sticky CTA */
+  .sticky-cta{
+    position:fixed;bottom:24px;right:24px;z-index:100;
+    background:var(--pink);color:#fff;padding:16px 24px;border-radius:50px;
+    box-shadow:0 12px 40px rgba(230,59,122,.4);font-weight:700;text-decoration:none;
+    display:flex;align-items:center;gap:8px;transition:transform .2s;
+  }
+  .sticky-cta:hover{transform:scale(1.05)}
+
+  /* Responsive */
+  @media(max-width:920px){
+    .hero-grid,.konzept-grid,.form-grid{grid-template-columns:1fr;gap:40px}
+    .hero-image{aspect-ratio:16/10}
+    .vorteile-grid,.formate-grid,.schritte-grid,.testi-grid{grid-template-columns:1fr}
+    .format-card.featured{transform:none}
+    .trust-grid{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .nav-links{display:none}
+    section{padding:50px 0}
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP CONTACT BAR -->
+<div class="topbar">
+  <div class="container">
+    <div>📍 Eschenheimer Anlage 23A, 60318 Frankfurt am Main</div>
+    <div>📞 <a href="tel:01773456259">0177 3456 259</a> &nbsp;|&nbsp; ✉️ <a href="mailto:info@babybeach.de">info@babybeach.de</a></div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="container nav">
+    <a href="#" class="logo"><span class="sun">☀️</span><span class="baby">Baby</span><span class="beach">Beach</span></a>
+    <nav class="nav-links">
+      <a href="#vorteile">Vorteile</a>
+      <a href="#formate">Formate</a>
+      <a href="#investition">Investition</a>
+      <a href="#schritte">Ablauf</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontakt" class="btn btn-primary" style="padding:10px 22px;font-size:.9rem">Präsentation anfordern</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-badge">⭐ Bewährt seit 2010 · 63+ Standorte in Deutschland</span>
+        <h1>Werden Sie <span>BabyBeach-Lizenzpartner</span> und bauen Sie Ihre eigene Berufszukunft auf.</h1>
+        <p class="hero-sub">Der Salzspielplatz mit Meeresklima – ein neuer Open-Area-Trend für Familien 2026. <strong>0 % Royalties. 100 % Umsatz bleibt bei Ihnen.</strong> Schlüsselfertig, KfW-fähig, mit persönlicher Begleitung.</p>
+        <div class="hero-cta">
+          <a href="#kontakt" class="btn btn-primary btn-large">Kostenlose Präsentation anfordern →</a>
+          <a href="#vorteile" class="btn btn-outline btn-large">Konzept entdecken</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><span style="font-size:1.6rem">🏪</span><div><div class="num">63+</div><div class="lbl">Standorte</div></div></div>
+          <div class="hero-stat"><span style="font-size:1.6rem">⭐</span><div><div class="num">4,9 / 5</div><div class="lbl">10.000+ Bewertungen</div></div></div>
+          <div class="hero-stat"><span style="font-size:1.6rem">🏦</span><div><div class="num">KfW</div><div class="lbl">finanzierungsfähig</div></div></div>
+        </div>
+      </div>
+      <div class="hero-image"><img src="hero-foto.jpg" alt="Kind spielt fröhlich im BabyBeach-Salzspielplatz"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-item"><span class="n">2010</span><span class="l">Gegründet</span></div>
+      <div class="trust-item"><span class="n">63+</span><span class="l">Standorte DE</span></div>
+      <div class="trust-item"><span class="n">10.000+</span><span class="l">Eltern-Bewertungen</span></div>
+      <div class="trust-item"><span class="n">4,9 ★</span><span class="l">Durchschnitt</span></div>
+      <div class="trust-item"><span class="n">0 %</span><span class="l">Royalties</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- VORTEILE -->
+<section id="vorteile">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Ihre Vorteile</span>
+      <h2>Warum BabyBeach für Sie funktioniert</h2>
+      <p>Kein klassisches Franchise – sondern ein modernes Lizenzpartner-Modell ohne Belastungen.</p>
+    </div>
+    <div class="vorteile-grid">
+      <div class="vorteil">
+        <div class="icon">💰</div>
+        <h3>100 % Umsatz bleibt bei Ihnen</h3>
+        <p>Keine Royalties, keine umsatzabhängigen Abgaben, keine Pflichteinkäufe. Nur 99 €/Monat für Premium-Support – das ist alles.</p>
+      </div>
+      <div class="vorteil">
+        <div class="icon">🛡️</div>
+        <h3>Gebietsschutz inklusive</h3>
+        <p>Exklusiver Standortschutz. Wir analysieren Ihre PLZ kostenlos und reservieren Ihr Gebiet, sobald Sie unterzeichnet haben.</p>
+      </div>
+      <div class="vorteil">
+        <div class="icon">🎓</div>
+        <h3>Online-Akademie + Zertifikat</h3>
+        <p>10 Module: Abläufe, Marketing, Hygiene, Buchhaltung, Kommunikation. Sie werden zum/zur zertifizierten BabyBeach-Standortleiter:in.</p>
+      </div>
+      <div class="vorteil">
+        <div class="icon">🏗️</div>
+        <h3>Schlüsselfertige Eröffnung</h3>
+        <p>Technik, Möbel, Salz, Kassensystem, LED-Werbung – alles geliefert, montiert und eingewiesen. Sie schließen nur die Tür auf.</p>
+      </div>
+      <div class="vorteil">
+        <div class="icon">📣</div>
+        <h3>Marketing-Komplettpaket</h3>
+        <p>Logo, Website mit SEO, Social-Media-Vorlagen, Flyer, Banner, Eröffnungskampagne. Eltern kennen Sie, bevor Sie eröffnen.</p>
+      </div>
+      <div class="vorteil">
+        <div class="icon">🤝</div>
+        <h3>Partner-Community & Support</h3>
+        <p>Direkter Austausch mit 60+ aktiven Partnern. Premium-Support bei Behörden, Bauamt, Finanzierung und Eröffnung.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONZEPT -->
+<section class="konzept">
+  <div class="container">
+    <div class="konzept-grid">
+      <div>
+        <span class="eyebrow" style="display:inline-block;color:var(--pink);font-weight:700;text-transform:uppercase;font-size:.85rem;letter-spacing:1.5px;margin-bottom:12px">Ehrlich & transparent</span>
+        <h2>Was es bei BabyBeach <span class="accent">nicht</span> gibt</h2>
+        <p>Wir grenzen uns bewusst von klassischen Franchise-Modellen ab. Sie wissen vom ersten Tag genau, was Sie bekommen.</p>
+        <ul>
+          <li class="no">Keine versteckten Franchisegebühren</li>
+          <li class="no">Keine prozentuale Umsatzbeteiligung</li>
+          <li class="no">Keine Pflichtlieferanten zu überhöhten Preisen</li>
+          <li class="no">Keine Nachzahlungen nach Vertragsabschluss</li>
+          <li>Festpreisgarantie für Ihr gewähltes Format</li>
+          <li>100 % Ihres Umsatzes bleibt bei Ihnen</li>
+          <li>Klare Lernpfade für einen reibungslosen Start</li>
+        </ul>
+      </div>
+      <div class="konzept-img"><img src="konzept-foto.jpg" alt="BabyBeach – Salzspielplatz Konzept"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMATE -->
+<section id="formate">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">3 Formate</span>
+      <h2>Wählen Sie das passende BabyBeach für Ihren Standort</h2>
+      <p>Drei klar kalkulierte Konzepte – von kompakt bis groß, mit Festpreisgarantie.</p>
+    </div>
+    <div class="formate-grid">
+      <div class="format-card">
+        <h3>Klassik-Format</h3>
+        <div class="sub">Salzraum + Café + Spielecke</div>
+        <div class="size">Freie Größe</div>
+        <ul>
+          <li>1 Inhalationsraum (45 Min. Sitzungen)</li>
+          <li>Cafeteria-Bereich</li>
+          <li>Kleine Spielecke</li>
+          <li>Erweiterbar mit Café-Ausstattung</li>
+          <li>Ideal für kompakte Standorte</li>
+        </ul>
+        <a href="#kontakt" class="btn btn-outline">Preise anfordern</a>
+      </div>
+      <div class="format-card featured">
+        <h3>Action-Format</h3>
+        <div class="sub">5-Zonen-Salzwelt + Inhalatorium</div>
+        <div class="size">120–200 m²</div>
+        <ul>
+          <li>Open-Salz-Spielbereich (2 Std.)</li>
+          <li>Separates Salz-Inhalatorium</li>
+          <li>4 Themenwelten zur Auswahl</li>
+          <li>Café-Bereich mit Sicht zur Spielfläche</li>
+          <li>Eltern haben freien Eintritt → mehr Café-Umsatz</li>
+        </ul>
+        <a href="#kontakt" class="btn btn-primary">Präsentation anfordern</a>
+      </div>
+      <div class="format-card">
+        <h3>Mix-Format</h3>
+        <div class="sub">Kinder + Erwachsenen-Wellness</div>
+        <div class="size">150–180 m²</div>
+        <ul>
+          <li>2 separate Salzräume</li>
+          <li>Spielecke + vollwertige Cafeteria</li>
+          <li>Erwachsenen-Wellness-Angebot</li>
+          <li>Erweiterte Premium-Ausstattung</li>
+          <li>Höchste Umsatzdiversifizierung</li>
+        </ul>
+        <a href="#kontakt" class="btn btn-outline">Preise anfordern</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTITION -->
+<section id="investition" class="tight">
+  <div class="container">
+    <div class="invest">
+      <span class="eyebrow" style="display:inline-block;color:var(--yellow);font-weight:700;text-transform:uppercase;font-size:.85rem;letter-spacing:1.5px;margin-bottom:12px">Investition & Finanzierung</span>
+      <h2>Klare Zahlen statt versteckter Kosten</h2>
+      <p>Die genaue Investition richtet sich nach Format, Größe und Standort. Eine Spanne als Orientierung:</p>
+      <div class="invest-range">
+        <span class="num">ab ca. 31.500 €</span>
+        <span class="lbl">Festpreis je nach Format & m²</span>
+      </div>
+      <div class="invest-meta">
+        <div>🏦 <strong>KfW-finanzierungsfähig</strong> – Banken kennen unser Modell</div>
+        <div>📊 <strong>Businessplan inklusive</strong> – fertig zum Einreichen</div>
+        <div>💼 <strong>Liquiditätsplan inklusive</strong> – bis Eröffnung & 24 Monate</div>
+        <div>⏱️ <strong>Eröffnung in 2–4 Monaten</strong> ab Standortzusage</div>
+      </div>
+      <div style="margin-top:32px">
+        <a href="#kontakt" class="btn btn-primary btn-large">Detaillierte Preisliste anfordern</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHRITTE -->
+<section id="schritte" style="background:var(--soft)">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">In 3 Schritten</span>
+      <h2>Ihr Weg zum eigenen BabyBeach</h2>
+      <p>Klar strukturiert. Wir begleiten Sie von der Idee bis zur Eröffnung.</p>
+    </div>
+    <div class="schritte-grid">
+      <div class="schritt">
+        <div class="schritt-num">1</div>
+        <h3>Standort & Finanzierung</h3>
+        <p>Wir analysieren Ihre Region, helfen bei der Objektsuche und bereiten alle Unterlagen für Ihre Bank/KfW vor. Inklusive IST-Grundrissen und Businessplan.</p>
+      </div>
+      <div class="schritt">
+        <div class="schritt-num">2</div>
+        <h3>Marke & Sichtbarkeit</h3>
+        <p>Logo, Website mit SEO, Print-Materialien (Flyer, Abokarten, Plakate), Außenwerbung und Social-Media-Vorlagen – Eltern kennen Sie schon vor der Eröffnung.</p>
+      </div>
+      <div class="schritt">
+        <div class="schritt-num">3</div>
+        <h3>Eröffnung schlüsselfertig</h3>
+        <p>Lieferung & Montage von Inhalations-Technik, Kassensystem, Möbeln und LED-Werbung. Komplett-Schulung für Technik vor Ort.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="partner">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Partner-Stimmen</span>
+      <h2>Was unsere Lizenzpartner sagen</h2>
+      <p>Viele unserer heutigen Partner waren zuerst selbst BabyBeach-Kunden.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi">
+        <div class="stars">★★★★★</div>
+        <blockquote>„Wir waren ab Tag 1 voll. Die Eröffnungskampagne hat uns viele Anmeldungen gebracht, bevor wir überhaupt offen waren. Das BabyBeach-Team begleitet wirklich Schritt für Schritt."</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">JA</div>
+          <div>
+            <div class="testi-name">Jasmin, BabyBeach Sulzbach</div>
+            <div class="testi-loc">Eröffnet 2022</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi">
+        <div class="stars">★★★★★</div>
+        <blockquote>„Ich war selbst zuerst Kundin und habe sofort gemerkt: Dieses Konzept hat Zukunft. Die schlüsselfertige Eröffnung war ein Traum – ich konnte mich auf meine Eltern und Kinder konzentrieren."</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">CL</div>
+          <div>
+            <div class="testi-name">Claudia, BabyBeach Hamburg</div>
+            <div class="testi-loc">Eröffnet 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi">
+        <div class="stars">★★★★★</div>
+        <blockquote>„Was mir wirklich gefällt: keine Royalties – was ich erwirtschafte, bleibt bei mir. Der Café-Umsatz war eine schöne Überraschung. Berlin liebt BabyBeach!"</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">ZE</div>
+          <div>
+            <div class="testi-name">Zeynep, BabyBeach Berlin</div>
+            <div class="testi-loc">Eröffnet 2023</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Häufige Fragen</span>
+      <h2>Was Sie als Investor wissen wollen</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q">Wie hoch ist die Gesamtinvestition wirklich?</div><div class="faq-a"><p>Die Investition beginnt bei ca. 31.500 € für das Klassik-Format und reicht je nach Größe und Standort bis zu ca. 39.000 €. Sie erhalten eine detaillierte Festpreis-Aufstellung in Ihrer persönlichen Präsentation und auf Nachfrage einen Businessplan.</p><p style="margin-top:12px;padding:14px;background:#FFF8E5;border-left:4px solid var(--yellow);border-radius:8px;font-size:.95rem"><strong>Hinweis:</strong> Zusätzliche Kosten wie Kaution, Umbau und Zusatzausstattung sind nicht im Paket enthalten.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Brauche ich Vorerfahrung in Gastronomie oder Medizin?</div><div class="faq-a"><p>Nein. Viele unserer Partner sind Quereinsteiger – häufig Eltern, die selbst Kunden bei uns waren. Sie durchlaufen unsere Online-Akademie mit 10 Modulen und erhalten ein Zertifikat als BabyBeach-Standortleiter:in.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Wie funktioniert die Finanzierung?</div><div class="faq-a"><p>Das Konzept ist KfW-fähig. Banken kennen unser Modell. Wir bereiten den vollständigen Business- und Liquiditätsplan für Sie auf – einreichfertig. Viele Partner finanzieren über KfW-Gründungsdarlehen mit 10–20 % Eigenkapital.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Wie lange dauert es bis zur Eröffnung?</div><div class="faq-a"><p>Ab Standortzusage und Finanzierungsfreigabe rechnen wir mit 2–4 Monaten bis zur Eröffnung. Bauphase, Lieferungen, Schulungen und Eröffnungskampagne laufen parallel.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Was bedeutet „Lizenzpartner" statt Franchise konkret?</div><div class="faq-a"><p>Sie führen Ihren Standort eigenständig, nutzen aber die geschützte Marke, das bewährte Konzept, die Akademie und unser Netzwerk. Es gibt keine Umsatzbeteiligung, keine Pflichteinkäufe. Nur 99 €/Monat Premium-Support.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Welche Umsatzquellen habe ich?</div><div class="faq-a"><p>Eintritte (18–24 € pro Kind), Café-Umsatz (6–10 € pro Besuch), Geburtstagsfeiern, Gruppenangebote (Kitas, B2B), Gutscheine und Abokarten. Der Café-Bereich macht bei vielen Partnern 25–35 % des Umsatzes aus.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Was ist im Premium-Support enthalten?</div><div class="faq-a"><p>SEO-Pflege Ihrer Website, Social-Media-Vorlagen, monatlich neue Werbematerialien, Zugang zur Medienbibliothek, Partner-Community-Austausch, technischer Support und Behörden-Beratung.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section" id="kontakt">
+  <div class="container">
+    <div class="form-grid">
+      <div class="form-info">
+        <span class="eyebrow" style="display:inline-block;color:var(--pink);font-weight:700;text-transform:uppercase;font-size:.85rem;letter-spacing:1.5px;margin-bottom:12px">Erster Schritt</span>
+        <h2>Kostenlose Präsentation anfordern</h2>
+        <p style="margin-bottom:24px">Sie erhalten in 24 Stunden:</p>
+        <ul>
+          <li>Detaillierte Preisliste aller 3 Formate</li>
+          <li>Standort-Vorprüfung Ihrer PLZ</li>
+          <li>Beispiel-Businessplan mit Umsatzprognose</li>
+          <li>Persönliches Telefongespräch mit dem BB-Team</li>
+          <li>100 % unverbindlich, keine Verpflichtung</li>
+        </ul>
+        <div style="margin-top:32px;padding:20px;background:#fff;border-radius:14px;box-shadow:var(--shadow)">
+          <div style="font-weight:700;margin-bottom:8px">Direkter Kontakt:</div>
+          <div>📞 <a href="tel:01773456259" style="color:var(--pink);text-decoration:none;font-weight:700">0177 3456 259</a> (auch WhatsApp)</div>
+          <div>✉️ <a href="mailto:info@babybeach.de" style="color:var(--pink);text-decoration:none;font-weight:700">info@babybeach.de</a></div>
+        </div>
+      </div>
+      <form class="form-card" action="https://formsubmit.co/info@babybeach.de" method="POST">
+        <input type="hidden" name="_subject" value="Neue Partner-Anfrage – BabyBeach Webseite">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_autoresponse" value="Vielen Dank für Ihre Anfrage bei BabyBeach! Wir melden uns innerhalb von 24 Stunden bei Ihnen mit allen Informationen und Ihrer persönlichen Präsentation. Herzliche Grüße – Ihr BabyBeach-Team">
+        <h3>Jetzt Präsentation anfordern</h3>
+        <p>Beantworten Sie 5 kurze Fragen.</p>
+        <div class="field"><label>Vor- und Nachname *</label><input required type="text" name="Name" placeholder="Max Mustermann"></div>
+        <div class="field"><label>E-Mail *</label><input required type="email" name="Email" placeholder="ihre@email.de"></div>
+        <div class="field"><label>Telefon / WhatsApp *</label><input required type="tel" name="Telefon" placeholder="0151 12345678"></div>
+        <div class="field"><label>PLZ Ihres Wunschstandorts *</label><input required type="text" name="PLZ" placeholder="60318"></div>
+        <div class="field"><label>Welches Format interessiert Sie?</label>
+          <select name="Format">
+            <option>Noch unentschieden</option>
+            <option>Klassik-Format</option>
+            <option>Action-Format (5 Zonen)</option>
+            <option>Mix-Format</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-large" style="width:100%">Präsentation jetzt anfordern →</button>
+        <p class="small" style="margin-top:12px;text-align:center">🔒 Ihre Daten werden DSGVO-konform behandelt und gehen direkt an info@babybeach.de</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ÜBER UNS -->
+<section style="background:var(--soft);text-align:center" class="tight">
+  <div class="container" style="max-width:760px">
+    <span class="eyebrow" style="display:inline-block;color:var(--pink);font-weight:700;text-transform:uppercase;font-size:.85rem;letter-spacing:1.5px;margin-bottom:12px">Hinter BabyBeach</span>
+    <h2>Gegründet 2010 von Irina Eirich</h2>
+    <p style="font-size:1.1rem;margin-top:16px">Sportmedizinerin und ehemalige Basketball-Nationalspielerin. Ihre Mission: Familien einen Ort schenken, an dem Kinder spielerisch durchatmen können – und Eltern endlich entspannt zur Ruhe kommen. Heute mit 63+ Standorten in ganz Deutschland.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:16px"><span class="sun">☀️</span><span style="color:var(--pink)">Baby</span><span style="color:var(--blue)">Beach</span></div>
+        <p style="color:rgba(255,255,255,.7);font-size:.95rem">Indoor-Salzspielplatz mit Meeresklima. Lizenzpartner-Konzept seit 2010.</p>
+      </div>
+      <div>
+        <h4>Partner werden</h4>
+        <a href="#vorteile">Vorteile</a>
+        <a href="#formate">Formate</a>
+        <a href="#investition">Investition</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Webseiten</h4>
+        <a href="https://www.babybeach.de" target="_blank">babybeach.de</a>
+        <a href="https://www.babybeach-salzspielplatz.de" target="_blank">babybeach-salzspielplatz.de</a>
+        <a href="https://www.instagram.com/babybeach_partnerwerden/" target="_blank">Instagram</a>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <a href="tel:01773456259">📞 0177 3456 259</a>
+        <a href="mailto:info@babybeach.de">✉️ info@babybeach.de</a>
+        <a>📍 Eschenheimer Anlage 23A,<br>60318 Frankfurt</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 BabyBeach · <a href="https://www.babybeach.de/about/" target="_blank" rel="noopener" style="display:inline">Impressum</a> · <a href="https://www.babybeach.de/j/privacy" target="_blank" rel="noopener" style="display:inline">Datenschutz</a> · <a href="https://www.babybeach.de/j/shop/terms" target="_blank" rel="noopener" style="display:inline">AGB</a>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY CTA -->
+<a href="#kontakt" class="sticky-cta">📋 Präsentation anfordern</a>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(q=>{
+    q.addEventListener('click',()=>q.parentElement.classList.toggle('open'));
+  });
+</script>
+
+</body>
+</html>
